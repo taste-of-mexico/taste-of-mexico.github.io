@@ -334,7 +334,7 @@ const DISHES=[
         es:"El arroz llega listo como guarnición — cómelo con tenedor junto al platillo principal que lo acompañe, mezclando una cucharada con salsas o frijoles si lo deseas. Es suave, así que combina bien con platillos más picantes en el mismo plato."}},
 
   // DRINKS (AGUAS FRESCAS)
-  {id:"horchata",cat:"drinks",diet:"vegetarian",active:true,a:[],img:"",video:"",
+  {id:"horchata",cat:"drinks",diet:"vegetarian",active:true,a:["milk"],img:"",video:"",
     en:{n:"Horchata",d:"Traditional Mexican rice drink with cinnamon and brown cane sugar, served cold."},
     es:{n:"Horchata",d:"Bebida tradicional mexicana de arroz con canela y azúcar morena de caña, servida fría."},
     culture:{en:"Horchata is one of Mexico's classic aguas frescas — the light, cold drinks sold from big glass jars at markets, street stalls and family tables across the country. Made from rice and cinnamon, it's creamy-looking yet refreshing, an everyday drink that goes with almost any meal and is especially welcome on a hot day.",
@@ -395,11 +395,20 @@ const WEEKLY_MENU={
     {id:"tamales",
       prices:[{q:1,p:8},{q:2,p:15},{q:3,p:21}],
       en:{n:"Red Tamales",d:"approx. 120 g each, wrapped in corn husk",
-        opts:[{n:"Pollo",n2:"Chicken",dish:"chicken-red-tamales"},{n:"Puerco",n2:"Pork",dish:"pork-red-tamales"},{n:"Nopal con queso",n2:"Nopal with cheese",veg:true,dish:"nopales-cheese-tamales"}],
+        opts:[{n:"Pollo",n2:"Chicken",dish:"chicken-red-tamales"},{n:"Puerco",n2:"Pork",dish:"pork-red-tamales"}],
         note:"Mix any flavours in your combo."},
       es:{n:"Tamales Rojos",d:"de aprox. 120 g c/u, envueltos en hoja de maíz",
-        opts:[{n:"Pollo",dish:"chicken-red-tamales"},{n:"Puerco",dish:"pork-red-tamales"},{n:"Nopal con queso",veg:true,dish:"nopales-cheese-tamales"}],
+        opts:[{n:"Pollo",dish:"chicken-red-tamales"},{n:"Puerco",dish:"pork-red-tamales"}],
         note:"Mezcla los sabores que quieras en tu combo."}},
+
+    {id:"tortas",
+      prices:[{p:6,en:"each",es:"c/u"}],
+      en:{n:"Tortas",n2:"Mexican Sandwiches",d:"on a crusty bread roll · al pastor and grilled pork with beans and pico de gallo · fajitas with bell pepper and onion strips",
+        opts:[{n:"Pollo al pastor",n2:"Chicken al pastor"},{n:"Puerco asado",n2:"Grilled pork",dish:"grilled-pork-torta"},{n:"Pollo en fajitas",n2:"Chicken fajitas"}],
+        note:"Add your own: chopped onion with coriander, cream and/or habanero chilli."},
+      es:{n:"Tortas",d:"en pan crujiente · pastor y asado con frijoles y pico de gallo · fajitas con tiras de chile morrón y cebolla",
+        opts:[{n:"Pollo al pastor"},{n:"Puerco asado",dish:"grilled-pork-torta"},{n:"Pollo en fajitas"}],
+        note:"Agrégale a tu gusto: cebolla picada con cilantro, crema y/o chile habanero."}},
 
     {id:"aguas-frescas",
       prices:[{p:3},{p:2,en:"with any dish",es:"con cualquier platillo"}],

@@ -257,12 +257,7 @@
   #about{background:var(--paper-2);}
   .team-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:24px;margin-top:44px;}
   .member{background:var(--color-cream);border:1px solid var(--line);border-radius:18px;overflow:hidden;text-align:center;}
-  .photo-ph{aspect-ratio:1/1;background:
-      radial-gradient(circle at 50% 38%,#fff 0 28%,transparent 28%),
-      linear-gradient(135deg,var(--color-talavera-blue),var(--color-nopal-green));
-    display:flex;align-items:flex-end;justify-content:center;position:relative;}
-  .photo-ph::before{content:"";position:absolute;bottom:0;width:60%;height:34%;background:#fff;border-radius:50% 50% 0 0;opacity:.92;}
-  .photo-ph span{position:relative;z-index:2;margin-bottom:18px;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:#fff;font-weight:700;background:rgba(0,0,0,.28);padding:5px 12px;border-radius:999px;}
+  .member-photo{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 25%;}
   .member-body{padding:24px 22px 28px;}
   .member-name{font-family:var(--display);font-weight:700;font-size:1.3rem;}
   .member-role{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--color-chile-red);margin:8px 0 14px;line-height:1.5;overflow-wrap:break-word;hyphens:auto;max-width:100%;}
@@ -436,8 +431,11 @@
       <div class="order-card">
         <span class="tag" data-en="In person" data-es="En persona">In person</span>
         <h3 data-en="At the markets" data-es="En los mercados">At the markets</h3>
-        <p data-en="Find our stall at local markets around Limerick. Check our social media for the weekly schedule." data-es="Encuentra nuestro puesto en mercados locales de Limerick. Revisa nuestras redes para el horario semanal.">Find our stall at local markets around Limerick. Check our social media for the weekly schedule.</p>
-        <a href="#contact" class="btn btn-out" data-en="See socials" data-es="Ver redes">See socials</a>
+        <p data-en="Every Friday, 10am–2pm, at the Castletroy Farmers Market, Castletroy Shopping Centre, Castletroy, Co. Limerick. Check our social media for other markets and events." data-es="Todos los viernes, de 10 am a 2 pm, en el Castletroy Farmers Market, Castletroy Shopping Centre, Castletroy, Co. Limerick. Revisa nuestras redes para otros mercados y eventos.">Every Friday, 10am–2pm, at the Castletroy Farmers Market, Castletroy Shopping Centre, Castletroy, Co. Limerick. Check our social media for other markets and events.</p>
+        <div class="cta-row">
+          <a href="https://maps.app.goo.gl/iikGngTXQj3tTtyX7" target="_blank" rel="noopener" class="btn btn-out" data-en="See on map" data-es="Ver en el mapa">See on map</a>
+          <a href="#contact" class="btn btn-out" data-en="See socials" data-es="Ver redes">See socials</a>
+        </div>
       </div>
     </div>
   </div>
@@ -470,7 +468,7 @@
     <div class="weekly" id="this-week" hidden>
       <span class="tag weekly-tag" data-en="With prices" data-es="Con precios">With prices</span>
       <h3 class="weekly-title" data-en="This Week" data-es="Esta Semana">This Week</h3>
-      <p class="weekly-sub" data-en="What we're serving this week" data-es="Lo que servimos esta semana">What we're serving this week</p>
+      <p class="weekly-sub" data-en="What we're serving this week · Valid 4–11 December 2026" data-es="Lo que servimos esta semana · Vigente del 4 al 11 de diciembre de 2026">What we're serving this week · Valid 4–11 December 2026</p>
       <div id="weeklyRoot"></div>
     </div>
     <!-- CATERING: the general dish catalogue lives on catering.html (made to order) -->
@@ -500,10 +498,11 @@
     <div class="sec-head">
       <span class="sec-eyebrow" data-en="Who we are" data-es="Quiénes somos">Who we are</span>
       <h2 class="sec-title" data-en="The people behind Taste of Mexico" data-es="La gente detrás de Taste of Mexico">The people behind Taste of Mexico</h2>
+      <p class="sec-intro" data-en="Traditional Mexican cuisine is recognised by UNESCO as an Intangible Cultural Heritage of Humanity (2010), and it is the tradition we cook by." data-es="La cocina tradicional mexicana está reconocida por la UNESCO como Patrimonio Cultural Inmaterial de la Humanidad (2010), y es la tradición con la que cocinamos.">Traditional Mexican cuisine is recognised by UNESCO as an Intangible Cultural Heritage of Humanity (2010), and it is the tradition we cook by.</p>
     </div>
     <div class="team-grid">
       <div class="member">
-        <div class="photo-ph"><span data-en="Add photo" data-es="Agregar foto">Add photo</span></div>
+        <img class="member-photo" src="img/team/vicente.webp" alt="Vicente Rodriguez Hernandez" width="396" height="847" loading="lazy">
         <div class="member-body">
           <div class="member-name">Vicente Rodriguez Hernandez</div>
           <span class="member-role" data-en="Founder, Director &amp; Accountant" data-es="Fundador, Director y Contador">Founder, Director &amp; Accountant</span>
@@ -511,7 +510,7 @@
         </div>
       </div>
       <div class="member">
-        <div class="photo-ph"><span data-en="Add photo" data-es="Agregar foto">Add photo</span></div>
+        <img class="member-photo" src="img/team/david.webp" alt="David Enrique Ochoa Diaz" width="397" height="849" loading="lazy">
         <div class="member-body">
           <div class="member-name">David Enrique Ochoa Diaz</div>
           <span class="member-role" data-en="Founder · Operations &amp; Compliance Manager · Software Architect &amp; Digital Business Systems Designer" data-es="Fundador · Gerente de Operaciones y Cumplimiento · Arquitecto de Software y Diseñador de Sistemas Digitales de Negocio">Founder · Operations &amp; Compliance Manager · Software Architect &amp; Digital Business Systems Designer</span>
@@ -519,7 +518,7 @@
         </div>
       </div>
       <div class="member">
-        <div class="photo-ph"><span data-en="Add photo" data-es="Agregar foto">Add photo</span></div>
+        <img class="member-photo" src="img/team/aracely.webp" alt="Aracely Sansores Gongora" width="394" height="815" loading="lazy">
         <div class="member-body">
           <div class="member-name">Aracely Sansores Gongora</div>
           <span class="member-role" data-en="Founder &amp; Head Chef" data-es="Fundadora y Chef Ejecutiva">Founder &amp; Head Chef</span>
