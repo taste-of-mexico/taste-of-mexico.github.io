@@ -5,6 +5,11 @@ For every *.png in img/dish/ (skipping any with real alpha transparency):
   - <name>-large.webp  max width 1400px, quality 85  (lightbox / zoomed view)
 Aspect ratio is preserved and images are never upscaled. Original PNGs are kept.
 
+For every *.jpg / *.jpeg / *.png in img/team/ (team member photos):
+  - <name>.webp        max width 800px,  quality 82  (About section photo)
+EXIF orientation is applied first. Aspect ratio is preserved, never upscaled,
+and originals are kept.
+
 img/hero-food.png has real transparency and is never converted to WebP; it is
 only re-saved in place with lossless PNG recompression (alpha untouched).
 
@@ -14,10 +19,12 @@ Usage:
 """
 from pathlib import Path
 
-from PIL import Image
+from PIL import Image, ImageOps
 
 ROOT = Path(__file__).resolve().parent
 DISH_DIR = ROOT / "dish"
+TEAM_DIR = ROOT / "team"
+TEAM_EXTS = (".jpg", ".jpeg", ".png")
 HERO_FILE = ROOT / "hero-food.png"
 
 THUMB_MAX_W = 800
@@ -67,6 +74,28 @@ def convert_dish_photos():
     return rows
 
 
+def convert_team_photos():
+    rows = []
+    if not TEAM_DIR.is_dir():
+        return rows
+    for src in sorted(p for p in TEAM_DIR.iterdir() if p.suffix.lower() in TEAM_EXTS):
+        with Image.open(src) as im:
+            rgb = ImageOps.exif_transpose(im).convert("RGB")
+            before_kb = src.stat().st_size / 1024
+            thumb = resized(rgb, THUMB_MAX_W)
+            thumb_path = src.with_suffix(".webp")
+            thumb.save(thumb_path, "WEBP", quality=THUMB_QUALITY)
+            rows.append((src.name, before_kb, thumb_path.name, thumb.width, thumb.height,
+                         thumb_path.stat().st_size / 1024))
+    return rows
+
+
+def print_team_rows(rows):
+    print(f"\nTeam photos: {len(rows)} converted")
+    for (orig, before_kb, tname, tw, th, tkb) in rows:
+        print(f"  {orig:20} {before_kb:8.1f} KB -> {tname:20} {str(tw)+'x'+str(th):10} {tkb:8.1f} KB")
+
+
 def recompress_hero():
     with Image.open(HERO_FILE) as im:
         before_kb = HERO_FILE.stat().st_size / 1024
@@ -91,6 +120,8 @@ def main():
     print(f"  Thumbnails total:      {total_thumb:9.1f} KB")
     print(f"  Large versions total:  {total_large:9.1f} KB")
     print(f"  Thumb+large total:     {total_thumb+total_large:9.1f} KB  (vs {total_before:.1f} KB originals)")
+
+    print_team_rows(convert_team_photos())
 
     hero_before, hero_after = recompress_hero()
     print(f"\nHero PNG recompressed: {hero_before:.1f} KB -> {hero_after:.1f} KB")
