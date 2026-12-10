@@ -387,28 +387,30 @@ const DISHES=[
    Leave items empty (items:[]) to hide the whole section. */
 const WEEKLY_MENU={
   items:[
-    {id:"pozole",dish:"pork-red-pozole",
-      prices:[{q:1,p:16},{q:2,p:30},{q:3,p:45}],
-      en:{n:"Pozole Rojo",n2:"Red Pozole",d:"traditional, with pork · 500 ml container"},
-      es:{n:"Pozole Rojo",d:"tradicional, con puerco · contenedor de 500 ml"}},
-
     {id:"tamales",
-      prices:[{q:1,p:8},{q:2,p:15},{q:3,p:21}],
-      en:{n:"Red Tamales",d:"approx. 120 g each, wrapped in corn husk",
+      prices:[{q:1,p:8},{q:2,p:15}],
+      en:{n:"Red Tamales",d:"in guajillo chilli sauce · corn masa with vegetable shortening · approx. 120 g each",
         opts:[{n:"Pollo",n2:"Chicken",dish:"chicken-red-tamales"},{n:"Puerco",n2:"Pork",dish:"pork-red-tamales"}],
         note:"Mix any flavours in your combo."},
-      es:{n:"Tamales Rojos",d:"de aprox. 120 g c/u, envueltos en hoja de maíz",
+      es:{n:"Tamales Rojos",d:"en salsa de chile guajillo · masa de maíz con manteca vegetal · de aprox. 120 g c/u",
         opts:[{n:"Pollo",dish:"chicken-red-tamales"},{n:"Puerco",dish:"pork-red-tamales"}],
         note:"Mezcla los sabores que quieras en tu combo."}},
 
     {id:"tortas",
       prices:[{p:6,en:"each",es:"c/u"}],
-      en:{n:"Tortas",n2:"Mexican Sandwiches",d:"on a crusty bread roll · al pastor and grilled pork with beans and pico de gallo · fajitas with bell pepper and onion strips",
-        opts:[{n:"Pollo al pastor",n2:"Chicken al pastor"},{n:"Puerco asado",n2:"Grilled pork",dish:"grilled-pork-torta"},{n:"Pollo en fajitas",n2:"Chicken fajitas"}],
+      en:{n:"Tortas",n2:"Mexican Sandwiches",d:"on a baguette portion · grilled pork and al pastor with beans and pico de gallo · alambre with chicken, pork, chorizo, onion, bell pepper and bacon",
+        opts:[{n:"Puerco asado",n2:"Grilled pork",dish:"grilled-pork-torta"},{n:"Pollo al pastor",n2:"Chicken al pastor"},{n:"Alambre",n2:"Alambre"}],
         note:"Add your own: chopped onion with coriander, cream and/or habanero chilli."},
-      es:{n:"Tortas",d:"en pan crujiente · pastor y asado con frijoles y pico de gallo · fajitas con tiras de chile morrón y cebolla",
-        opts:[{n:"Pollo al pastor"},{n:"Puerco asado",dish:"grilled-pork-torta"},{n:"Pollo en fajitas"}],
+      es:{n:"Tortas",d:"en porción de baguette · asado y pastor con frijoles y pico de gallo · alambre con pollo, puerco, chorizo, cebolla, chile morrón y tocino",
+        opts:[{n:"Puerco asado",dish:"grilled-pork-torta"},{n:"Pollo al pastor"},{n:"Alambre"}],
         note:"Agrégale a tu gusto: cebolla picada con cilantro, crema y/o chile habanero."}},
+
+    {id:"tacos",
+      prices:[{q:3,p:7}],
+      en:{n:"Tacos",d:"on corn tortillas · with lime, pico de gallo, onion with coriander and habanero chilli to taste",
+        opts:[{n:"Puerco asado",n2:"Grilled pork"},{n:"Pollo al pastor",n2:"Chicken al pastor"},{n:"Alambre",n2:"Alambre"}]},
+      es:{n:"Tacos",d:"en tortilla de maíz · con limón, pico de gallo, cebolla con cilantro y chile habanero al gusto",
+        opts:[{n:"Puerco asado"},{n:"Pollo al pastor"},{n:"Alambre"}]}},
 
     {id:"aguas-frescas",
       prices:[{p:3},{p:2,en:"with any dish",es:"con cualquier platillo"}],
@@ -422,6 +424,8 @@ const WEEKLY_MENU={
      es:"Ningún platillo es picante. Salsa picante aparte, a solicitud."},
     {en:"Delivery available — extra charge applies (ask us).",
      es:"Servicio a domicilio disponible — cargo extra (consúltanos)."},
+    {en:"Pastor, grilled pork and alambre contain soy, sulphites and gluten (wheat). Alambre also contains milk and celery. Horchata contains milk.",
+     es:"El pastor, el asado y el alambre llevan soya, sulfitos y gluten (trigo). El alambre lleva además leche y apio. La horchata lleva leche."},
     {en:"Ask our team about allergens.",
      es:"Consulta alérgenos con nuestro equipo."}
   ]
