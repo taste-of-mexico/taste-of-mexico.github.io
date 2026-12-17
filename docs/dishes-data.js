@@ -6,7 +6,8 @@ const ALLERGENS={
   sesame:{en:"Sesame",es:"Sésamo"},
   nuts:{en:"Tree nuts",es:"Frutos de cáscara"},
   peanuts:{en:"Peanuts",es:"Cacahuate"},
-  sulphites:{en:"Sulphites",es:"Sulfitos"}
+  sulphites:{en:"Sulphites",es:"Sulfitos"},
+  celery:{en:"Celery",es:"Apio"}
 };
 
 /* Visibility: add "active:false" to a dish object to hide it from the menu (index.html)
@@ -211,7 +212,7 @@ const DISHES=[
         es:"Desenvuelve la hoja de maíz o de plátano en la mesa — es solo el envoltorio, no se come — para revelar la masa con nopales y queso fundido. Cómelo con las manos o con tenedor, añadiendo salsa aparte al gusto."}},
 
   // TACOS & TORTAS
-  {id:"tacos-al-pastor",cat:"tacos",active:true,a:["sulphites"],img:"/img/dish/Tacos al Pastor.webp",imgW:800,imgH:498,video:"",
+  {id:"tacos-al-pastor",cat:"tacos",active:true,a:["gluten","soy","sulphites"],img:"/img/dish/Tacos al Pastor.webp",imgW:800,imgH:498,video:"",
     en:{n:"Tacos al Pastor",n2:"Pastor Tacos",d:"Three corn tortilla tacos with pastor-marinated pork, onion, coriander and pineapple."},
     es:{n:"Tacos al Pastor",d:"Tres tacos de tortilla de maíz con cerdo marinado al pastor, cebolla, cilantro y piña."},
     culture:{en:"Tacos al pastor grew out of Lebanese-Mexican immigrant cooking, which brought spit-roasted, shawarma-style meat to central Mexico, where it was adapted with local chiles and a pineapple garnish to become one of Mexico's most beloved taquería dishes. It's quintessential street food, usually eaten standing at a taco stand rather than at a formal sit-down meal. Its mix of influences makes it a genuinely Mexican dish, even though it's a relatively modern creation rather than a prehispanic one.",
@@ -221,7 +222,7 @@ const DISHES=[
     howToEat:{en:"The pastor-marinated pork comes piled onto small corn tortillas with onion, coriander and pineapple already on top. Add salsa to taste, then eat each taco by hand in a couple of bites — a squeeze of lime on top is common too.",
         es:"El cerdo marinado al pastor llega servido sobre pequeñas tortillas de maíz, con cebolla, cilantro y piña ya encima. Añade salsa al gusto y come cada taco con la mano en un par de bocados — también es común exprimirle un poco de limón."}},
 
-  {id:"tortas-al-pastor",cat:"tacos",active:true,a:["gluten","sulphites"],img:"/img/dish/Tortas al Pastor.webp",imgW:800,imgH:498,video:"",
+  {id:"tortas-al-pastor",cat:"tacos",active:true,a:["gluten","soy","sulphites"],img:"/img/dish/Tortas al Pastor.webp",imgW:800,imgH:498,video:"",
     en:{n:"Tortas al Pastor",n2:"Pastor Tortas",d:"Bolillo roll filled with pastor pork, beans, avocado, onion, coriander and salsa."},
     es:{n:"Tortas al Pastor",d:"Bolillo relleno de cerdo al pastor, con frijol, aguacate, cebolla, cilantro y salsa."},
     culture:{en:"The torta is Mexico's answer to the sandwich, built on a crusty bolillo roll and filled with whatever's cooking — here, the same pastor-marinated pork found in tacos al pastor. Like tacos al pastor, the filling traces back to Lebanese-Mexican immigrant cooking rather than an older tradition. Tortas are everyday, on-the-go food, sold at stalls and small shops across the country.",
@@ -231,27 +232,37 @@ const DISHES=[
     howToEat:{en:"The torta arrives assembled — pastor pork, beans, avocado, onion, coriander and salsa all inside the roll — so it's eaten by hand like a sandwich. Take it in both hands and bite in; extra salsa can be added on the side to taste.",
         es:"La torta llega armada — cerdo al pastor, frijol, aguacate, cebolla, cilantro y salsa, todo dentro del bolillo — así que se come con las manos como un sándwich. Tómala con ambas manos y muerde; se puede añadir más salsa aparte al gusto."}},
 
-  {id:"alambre-tortas",cat:"tacos",active:true,a:["gluten","milk"],img:"/img/dish/Alambre Tortas.webp",imgW:800,imgH:498,video:"",
-    en:{n:"Tortas de Alambre",n2:"Alambre Tortas",d:"Bolillo roll filled with alambre: meat with pepper, onion, bacon and melted cheese."},
-    es:{n:"Tortas de Alambre",d:"Bolillo relleno de alambre: carne con pimiento, cebolla, tocino y queso fundido."},
-    culture:{en:"Alambre is a modern taquería creation — griddled meat cooked together with pepper, onion, bacon and melted cheese — popular as a hearty, shareable filling rather than a dish with any ancient origin. Stuffed into a bolillo roll, it becomes a torta de alambre, a filling, everyday sandwich found at taco stands and torterías. It's a good example of how Mexican street food keeps evolving with new combinations.",
-        es:"El alambre es una creación moderna de taquería — carne a la plancha cocinada junto con pimiento, cebolla, tocino y queso fundido — popular como un relleno abundante y para compartir, sin ningún origen antiguo. Metido en un bolillo, se convierte en una torta de alambre, un sándwich sustancioso y cotidiano que se encuentra en puestos de tacos y torterías. Es un buen ejemplo de cómo la comida callejera mexicana sigue evolucionando con nuevas combinaciones."},
-    craft:{en:"The meat, pepper, onion and bacon are griddled together to order, not held under a heat lamp, so the alambre going into this torta is made fresh for each plate. It takes a few extra minutes, and we think it's worth it.",
-        es:"La carne, el pimiento, la cebolla y el tocino se cocinan juntos a la plancha al momento, no se mantienen bajo una lámpara de calor, así que el alambre de esta torta se prepara fresco para cada plato. Toma unos minutos extra, y creemos que vale la pena."},
-    howToEat:{en:"The torta comes filled and ready — alambre, melted cheese and all — so it's eaten by hand like a sandwich. Add salsa on the side to taste if you want extra heat.",
-        es:"La torta llega rellena y lista — alambre, queso fundido y todo — así que se come con las manos como un sándwich. Añade salsa aparte al gusto si quieres más picante."}},
+  {id:"alambre-tortas",cat:"tacos",active:true,a:["gluten","soy","sulphites","milk","celery"],img:"/img/dish/Alambre Tortas.webp",imgW:800,imgH:800,video:"",
+    en:{n:"Tortas de Alambre",n2:"Alambre Tortas",d:"Baguette portion filled with alambre: grilled chicken, pork, chorizo, bacon, onion and bell pepper, with beans and pico de gallo."},
+    es:{n:"Tortas de Alambre",d:"Porción de baguette rellena de alambre: pollo, puerco, chorizo, tocino, cebolla y chile morrón a la plancha, con frijoles y pico de gallo."},
+    culture:{en:"Alambre is a modern taquería creation — chicken, pork, chorizo and bacon griddled together with onion and bell pepper — popular as a hearty, shareable filling rather than a dish with any ancient origin. Tucked into bread, it becomes a torta de alambre, a filling, everyday sandwich found at taco stands and torterías. It's a good example of how Mexican street food keeps evolving with new combinations.",
+        es:"El alambre es una creación moderna de taquería — pollo, puerco, chorizo y tocino cocinados juntos a la plancha con cebolla y chile morrón — popular como un relleno abundante y para compartir, sin ningún origen antiguo. Metido en pan, se convierte en una torta de alambre, un sándwich sustancioso y cotidiano que se encuentra en puestos de tacos y torterías. Es un buen ejemplo de cómo la comida callejera mexicana sigue evolucionando con nuevas combinaciones."},
+    craft:{en:"The chicken, pork, chorizo, bacon, onion and bell pepper are griddled together to order, not held under a heat lamp, so the alambre going into this torta is made fresh for each plate. It takes a few extra minutes, and we think it's worth it.",
+        es:"El pollo, el puerco, el chorizo, el tocino, la cebolla y el chile morrón se cocinan juntos a la plancha al momento, no se mantienen bajo una lámpara de calor, así que el alambre de esta torta se prepara fresco para cada plato. Toma unos minutos extra, y creemos que vale la pena."},
+    howToEat:{en:"The torta comes filled and ready, with beans and pico de gallo, and is eaten by hand like a sandwich. Add chopped onion with coriander, cream or habanero chilli to taste.",
+        es:"La torta llega rellena y lista, con frijoles y pico de gallo, y se come con las manos como un sándwich. Agrega al gusto cebolla con cilantro, crema o chile habanero."}},
 
-  {id:"alambre-tacos",cat:"tacos",active:true,a:["milk"],img:"/img/dish/Alambre Tacos.webp",imgW:800,imgH:498,video:"",
-    en:{n:"Tacos de Alambre",n2:"Alambre Tacos",d:"Three corn tortilla tacos with griddled meat, pepper, onion, bacon and melted cheese."},
-    es:{n:"Tacos de Alambre",d:"Tres tacos de tortilla de maíz con carne a la plancha, pimiento, cebolla, tocino y queso fundido."},
-    culture:{en:"Alambre — griddled meat with pepper, onion, bacon and melted cheese — is a modern taquería favourite rather than a traditional or ancient dish, popular for how well its smoky, cheesy flavours work in a taco. It's often ordered as a shareable plate among friends. Its popularity shows how Mexican taco culture keeps inventing new combinations alongside the classics.",
-        es:"El alambre — carne a la plancha con pimiento, cebolla, tocino y queso fundido — es un favorito moderno de taquería y no un platillo tradicional o antiguo, popular por lo bien que combinan sus sabores ahumados y con queso en un taco. Suele pedirse como un plato para compartir entre amigos. Su popularidad muestra cómo la cultura del taco en México sigue inventando nuevas combinaciones junto a los clásicos."},
-    craft:{en:"Everything in this alambre — the meat, pepper, onion and bacon — is griddled together to order rather than pre-made in bulk, so it comes to the table freshly cooked each time. It's a small extra effort that makes a real difference.",
-        es:"Todo en este alambre — la carne, el pimiento, la cebolla y el tocino — se cocina junto a la plancha al momento y no se prepara en grandes cantidades por adelantado, así que llega a la mesa recién hecho cada vez. Es un pequeño esfuerzo extra que marca una diferencia real."},
-    howToEat:{en:"The griddled meat, pepper, onion, bacon and melted cheese come piled onto small corn tortillas, ready to eat. Add salsa to taste and eat each taco by hand, folded in half.",
-        es:"La carne a la plancha, el pimiento, la cebolla, el tocino y el queso fundido llegan servidos sobre pequeñas tortillas de maíz, listos para comer. Añade salsa al gusto y come cada taco con la mano, doblado a la mitad."}},
+  {id:"alambre-tacos",cat:"tacos",active:true,a:["gluten","soy","sulphites","milk","celery"],img:"/img/dish/Alambre Tacos.webp",imgW:800,imgH:800,video:"",
+    en:{n:"Tacos de Alambre",n2:"Alambre Tacos",d:"Three corn tortilla tacos with grilled chicken, pork, chorizo, bacon, onion and bell pepper."},
+    es:{n:"Tacos de Alambre",d:"Tres tacos de tortilla de maíz con pollo, puerco, chorizo, tocino, cebolla y chile morrón a la plancha."},
+    culture:{en:"Alambre — chicken, pork, chorizo and bacon griddled together with onion and bell pepper — is a modern taquería favourite rather than a traditional or ancient dish, popular for how well its smoky, savoury flavours work in a taco. It's often ordered as a shareable plate among friends. Its popularity shows how Mexican taco culture keeps inventing new combinations alongside the classics.",
+        es:"El alambre — pollo, puerco, chorizo y tocino cocinados juntos a la plancha con cebolla y chile morrón — es un favorito moderno de taquería y no un platillo tradicional o antiguo, popular por lo bien que combinan sus sabores ahumados y sabrosos en un taco. Suele pedirse como un plato para compartir entre amigos. Su popularidad muestra cómo la cultura del taco en México sigue inventando nuevas combinaciones junto a los clásicos."},
+    craft:{en:"Everything in this alambre — the chicken, pork, chorizo, bacon, onion and bell pepper — is griddled together to order rather than pre-made in bulk or held under a heat lamp, so it comes to the table freshly cooked each time. It's a small extra effort that makes a real difference.",
+        es:"Todo en este alambre — el pollo, el puerco, el chorizo, el tocino, la cebolla y el chile morrón — se cocina junto a la plancha al momento, no se prepara en grandes cantidades por adelantado ni se mantiene bajo una lámpara de calor, así que llega a la mesa recién hecho cada vez. Es un pequeño esfuerzo extra que marca una diferencia real."},
+    howToEat:{en:"The alambre comes piled onto small corn tortillas, ready to eat. Add lime, pico de gallo, onion with coriander and habanero chilli to taste, then eat each taco by hand, folded in half.",
+        es:"El alambre llega servido sobre pequeñas tortillas de maíz, listo para comer. Agrega al gusto limón, pico de gallo, cebolla con cilantro y chile habanero, y come cada taco con la mano, doblado a la mitad."}},
 
-  {id:"grilled-pork-torta",cat:"tacos",active:true,a:["gluten"],img:"/img/dish/Grilled Pork Torta.webp",imgW:800,imgH:500,video:"",
+  {id:"grilled-pork-tacos",cat:"tacos",active:true,a:["gluten","soy","sulphites"],img:"/img/dish/Grilled Pork Tacos.webp",imgW:800,imgH:800,video:"",
+    en:{n:"Tacos de Puerco Asado",n2:"Grilled Pork Tacos",d:"Three corn tortilla tacos with grilled pork, served with lime, pico de gallo, onion with coriander and habanero chilli to taste."},
+    es:{n:"Tacos de Puerco Asado",d:"Tres tacos de tortilla de maíz con puerco asado, servidos con limón, pico de gallo, cebolla con cilantro y chile habanero al gusto."},
+    culture:{en:"Tacos of meat grilled over coals or on a hot griddle are one of the great classics of Mexican street food, found at taco stands and family gatherings across the country. Their appeal is simple: well-seasoned meat, a warm corn tortilla and fresh salsas added to taste. It's everyday food, eaten standing at the stand or shared around the table.",
+        es:"Los tacos de carne asada a las brasas o a la plancha son uno de los grandes clásicos de la comida callejera mexicana, presentes en puestos de tacos y reuniones familiares de todo el país. Su encanto es sencillo: carne bien sazonada, una tortilla de maíz calientita y salsas frescas al gusto. Es comida de todos los días, que se come de pie en el puesto o se comparte en la mesa."},
+    craft:{en:"The pork is seasoned and grilled with care until tender, then chopped into small pieces so every corn tortilla gets an even, juicy filling. It's simple work, but getting the seasoning and the grill right makes all the difference.",
+        es:"El puerco se sazona y se asa con cuidado hasta quedar tierno, y luego se corta en trozos pequeños para que cada tortilla de maíz lleve un relleno parejo y jugoso. Es un trabajo sencillo, pero el punto de la sazón y del asado marca toda la diferencia."},
+    howToEat:{en:"The tacos come ready on corn tortillas. Add lime, pico de gallo, onion with coriander or habanero chilli to taste, then eat each taco by hand, folded in half.",
+        es:"Los tacos llegan listos sobre tortillas de maíz. Agrega al gusto limón, pico de gallo, cebolla con cilantro o chile habanero, y come cada taco con la mano, doblado a la mitad."}},
+
+  {id:"grilled-pork-torta",cat:"tacos",active:true,a:["gluten","soy","sulphites"],img:"/img/dish/Grilled Pork Torta.webp",imgW:800,imgH:500,video:"",
     en:{n:"Torta de Cerdo Asado",n2:"Grilled Pork Torta",d:"A 23 cm baguette spread with refried black beans, filled with grilled pork in small pieces, lettuce, sliced tomato, sliced onion and mashed avocado."},
     es:{n:"Torta de Cerdo Asado",d:"Baguette de 23 cm embarrado con frijoles negros, relleno de cerdo asado en trozos pequeños, lechuga, tomate en rodajas, cebolla en rodajas y aguacate en puré."},
     culture:{en:"The torta is Mexico's everyday take on the sandwich, and this one is built on a crisp 23 cm baguette-style roll instead of the more common bolillo. Piled with grilled pork, refried black beans, fresh vegetables and mashed avocado, it's the kind of hearty, filling food eaten at torta stands and small shops any time hunger calls — a quick lunch, an after-work bite, or a full meal on its own. Like most tortas, it's a staple of modern Mexican urban food culture rather than an older, ancestral dish.",
@@ -262,7 +273,7 @@ const DISHES=[
         es:"La torta llega armada y lista para comer — cerdo asado, frijoles negros, lechuga, tomate, cebolla y aguacate machacado, todo dentro del baguette — así que se come con las manos como un sándwich mexicano abundante. Cada mordida mezcla el cerdo, el frijol, el aguacate y las verduras frescas, y se puede añadir salsa o más chile aparte al gusto si se desea más picante."}},
 
   // GORDITAS & EMPANADAS
-  {id:"alambre-gorditas",cat:"gorditas",active:true,a:["milk"],img:"/img/dish/Alambre Gorditas.webp",imgW:800,imgH:498,video:"",
+  {id:"alambre-gorditas",cat:"gorditas",active:true,a:["gluten","milk","soy","sulphites"],img:"/img/dish/Alambre Gorditas.webp",imgW:800,imgH:498,video:"",
     en:{n:"Gorditas de Alambre",n2:"Alambre Gorditas",d:"Thick corn masa pockets filled with alambre: griddled meat with pepper, onion, bacon and melted cheese."},
     es:{n:"Gorditas de Alambre",d:"Masa de maíz gruesa rellena de alambre: carne a la plancha con pimiento, cebolla, tocino y queso fundido."},
     culture:{en:"Gorditas are thick pockets of corn masa, split open and stuffed with a filling — a format found across Mexico's street food. Filling them with alambre, a modern taquería mix of griddled meat, pepper, onion, bacon and melted cheese, brings together two staples of everyday Mexican eating rather than an ancient dish. They're a filling, hands-on snack sold at stalls and markets.",
@@ -303,7 +314,7 @@ const DISHES=[
         es:"La empanada llega caliente y lista, con salsa servida aparte para remojar o poner encima. Cómela con la mano, mordiendo desde la orilla, y remoja cada bocado en salsa al gusto."}},
 
   // MAINS
-  {id:"carnitas-al-pastor",cat:"mains",active:true,a:["sulphites"],img:"/img/dish/Carnitas al Pastor.webp",imgW:800,imgH:498,video:"",
+  {id:"carnitas-al-pastor",cat:"mains",active:true,a:["gluten","soy","sulphites"],img:"/img/dish/Carnitas al Pastor.webp",imgW:800,imgH:498,video:"",
     en:{n:"Carnitas al Pastor",n2:"Pastor Carnitas",d:"Pastor-marinated slow-cooked pork, crisped and juicy, with onion and coriander."},
     es:{n:"Carnitas al Pastor",d:"Cerdo confitado y marinado al estilo pastor, dorado y jugoso, con cebolla y cilantro."},
     culture:{en:"Carnitas is a classic Mexican way of slow-cooking pork until tender and then crisping it, traditionally associated with the state of Michoacán. This version gives it a pastor-style marinade, borrowing the seasoning of tacos al pastor — itself a modern, Lebanese-Mexican-influenced creation — to add a different layer of flavour to the classic technique. It's hearty, rustic food meant to be eaten fresh and hot.",
@@ -334,7 +345,7 @@ const DISHES=[
         es:"El arroz llega listo como guarnición — cómelo con tenedor junto al platillo principal que lo acompañe, mezclando una cucharada con salsas o frijoles si lo deseas. Es suave, así que combina bien con platillos más picantes en el mismo plato."}},
 
   // DRINKS (AGUAS FRESCAS)
-  {id:"horchata",cat:"drinks",diet:"vegetarian",active:true,a:["milk"],img:"",video:"",
+  {id:"horchata",cat:"drinks",diet:"vegetarian",active:true,a:["milk"],img:"/img/dish/Horchata.webp",imgW:800,imgH:800,video:"",
     en:{n:"Horchata",d:"Traditional Mexican rice drink with cinnamon and brown cane sugar, served cold."},
     es:{n:"Horchata",d:"Bebida tradicional mexicana de arroz con canela y azúcar morena de caña, servida fría."},
     culture:{en:"Horchata is one of Mexico's classic aguas frescas — the light, cold drinks sold from big glass jars at markets, street stalls and family tables across the country. Made from rice and cinnamon, it's creamy-looking yet refreshing, an everyday drink that goes with almost any meal and is especially welcome on a hot day.",
@@ -388,29 +399,29 @@ const DISHES=[
 const WEEKLY_MENU={
   items:[
     {id:"tamales",
-      prices:[{q:1,p:8},{q:2,p:15}],
+      prices:[{p:6,en:"each",es:"c/u"}],
       en:{n:"Red Tamales",d:"in guajillo chilli sauce · corn masa with vegetable shortening · approx. 120 g each",
-        opts:[{n:"Pollo",n2:"Chicken",dish:"chicken-red-tamales"},{n:"Puerco",n2:"Pork",dish:"pork-red-tamales"}],
-        note:"Mix any flavours in your combo."},
+        opts:[{n:"Pollo",n2:"Chicken",dish:"chicken-red-tamales"},{n:"Puerco",n2:"Pork",dish:"pork-red-tamales"}]},
       es:{n:"Tamales Rojos",d:"en salsa de chile guajillo · masa de maíz con manteca vegetal · de aprox. 120 g c/u",
-        opts:[{n:"Pollo",dish:"chicken-red-tamales"},{n:"Puerco",dish:"pork-red-tamales"}],
-        note:"Mezcla los sabores que quieras en tu combo."}},
+        opts:[{n:"Pollo",dish:"chicken-red-tamales"},{n:"Puerco",dish:"pork-red-tamales"}]}},
 
     {id:"tortas",
       prices:[{p:6,en:"each",es:"c/u"}],
-      en:{n:"Tortas",n2:"Mexican Sandwiches",d:"on a baguette portion · grilled pork and al pastor with beans and pico de gallo · alambre with chicken, pork, chorizo, onion, bell pepper and bacon",
-        opts:[{n:"Puerco asado",n2:"Grilled pork",dish:"grilled-pork-torta"},{n:"Pollo al pastor",n2:"Chicken al pastor"},{n:"Alambre",n2:"Alambre"}],
-        note:"Add your own: chopped onion with coriander, cream and/or habanero chilli."},
-      es:{n:"Tortas",d:"en porción de baguette · asado y pastor con frijoles y pico de gallo · alambre con pollo, puerco, chorizo, cebolla, chile morrón y tocino",
-        opts:[{n:"Puerco asado",dish:"grilled-pork-torta"},{n:"Pollo al pastor"},{n:"Alambre"}],
-        note:"Agrégale a tu gusto: cebolla picada con cilantro, crema y/o chile habanero."}},
+      en:{n:"Tortas",n2:"Mexican Sandwiches",d:"on a baguette portion · grilled pork with beans and pico de gallo · alambre with chicken, pork, chorizo, onion, bell pepper and bacon",
+        opts:[{n:"Puerco asado",n2:"Grilled pork",dish:"grilled-pork-torta"},{n:"Alambre",n2:"Alambre",dish:"alambre-tortas"}],
+        note:"Add your own: pico de gallo (tomato, onion, lime and salt), chopped onion with coriander, cream and/or habanero chilli."},
+      es:{n:"Tortas",d:"en porción de baguette · asado con frijoles y pico de gallo · alambre con pollo, puerco, chorizo, cebolla, chile morrón y tocino",
+        opts:[{n:"Puerco asado",dish:"grilled-pork-torta"},{n:"Alambre",dish:"alambre-tortas"}],
+        note:"Agrégale a tu gusto: pico de gallo (tomate, cebolla, limón y sal), cebolla picada con cilantro, crema y/o chile habanero."}},
 
     {id:"tacos",
       prices:[{q:3,p:7}],
-      en:{n:"Tacos",d:"on corn tortillas · with lime, pico de gallo, onion with coriander and habanero chilli to taste",
-        opts:[{n:"Puerco asado",n2:"Grilled pork"},{n:"Pollo al pastor",n2:"Chicken al pastor"},{n:"Alambre",n2:"Alambre"}]},
-      es:{n:"Tacos",d:"en tortilla de maíz · con limón, pico de gallo, cebolla con cilantro y chile habanero al gusto",
-        opts:[{n:"Puerco asado"},{n:"Pollo al pastor"},{n:"Alambre"}]}},
+      en:{n:"Tacos",d:"on corn tortillas",
+        opts:[{n:"Puerco asado",n2:"Grilled pork",dish:"grilled-pork-tacos"},{n:"Alambre",n2:"Alambre",dish:"alambre-tacos"}],
+        note:"Add your own: pico de gallo (tomato, onion, lime and salt), chopped onion with coriander, cream and/or habanero chilli."},
+      es:{n:"Tacos",d:"en tortilla de maíz",
+        opts:[{n:"Puerco asado",dish:"grilled-pork-tacos"},{n:"Alambre",dish:"alambre-tacos"}],
+        note:"Agrégale a tu gusto: pico de gallo (tomate, cebolla, limón y sal), cebolla picada con cilantro, crema y/o chile habanero."}},
 
     {id:"aguas-frescas",
       prices:[{p:3},{p:2,en:"with any dish",es:"con cualquier platillo"}],
@@ -424,8 +435,8 @@ const WEEKLY_MENU={
      es:"Ningún platillo es picante. Salsa picante aparte, a solicitud."},
     {en:"Delivery available — extra charge applies (ask us).",
      es:"Servicio a domicilio disponible — cargo extra (consúltanos)."},
-    {en:"Pastor, grilled pork and alambre contain soy, sulphites and gluten (wheat). Alambre also contains milk and celery. Horchata contains milk.",
-     es:"El pastor, el asado y el alambre llevan soya, sulfitos y gluten (trigo). El alambre lleva además leche y apio. La horchata lleva leche."},
+    {en:"Grilled pork and alambre contain soy, sulphites and gluten (wheat). Alambre also contains milk and celery. Horchata contains milk.",
+     es:"El asado y el alambre llevan soya, sulfitos y gluten (trigo). El alambre lleva además leche y apio. La horchata lleva leche."},
     {en:"Ask our team about allergens.",
      es:"Consulta alérgenos con nuestro equipo."}
   ]
