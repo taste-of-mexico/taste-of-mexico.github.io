@@ -412,7 +412,7 @@ function renderDish(){
         </div>
         <p class="dish-detail-desc">${t.d}</p>
         <div class="dish-allergens">${chips}</div>
-        <p class="spice-note">${spiceNote}</p>
+        ${DISH.cat==="drinks" ? "" : `<p class="spice-note">${spiceNote}</p>`}
       </div>
     </div>
     <div class="info-block">
