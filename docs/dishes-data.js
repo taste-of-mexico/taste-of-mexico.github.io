@@ -399,45 +399,31 @@ const DISHES=[
 const WEEKLY_MENU={
   items:[
     {id:"tamales",
-      prices:[{p:6,en:"each",es:"c/u"}],
+      prices:[{p:7,en:"each",es:"c/u"}],
       en:{n:"Red Tamales",d:"in guajillo chilli sauce · corn masa with vegetable shortening · approx. 120 g each",
-        opts:[{n:"Pollo",n2:"Chicken",dish:"chicken-red-tamales"},{n:"Puerco",n2:"Pork",dish:"pork-red-tamales"}]},
+        opts:[{n:"Pollo",n2:"Chicken",dish:"chicken-red-tamales"},{n:"Puerco",n2:"Pork",dish:"pork-red-tamales"},{n:"Nopal con queso",n2:"Cactus with cheese",dish:"nopales-cheese-tamales",veg:true}]},
       es:{n:"Tamales Rojos",d:"en salsa de chile guajillo · masa de maíz con manteca vegetal · de aprox. 120 g c/u",
-        opts:[{n:"Pollo",dish:"chicken-red-tamales"},{n:"Puerco",dish:"pork-red-tamales"}]}},
+        opts:[{n:"Pollo",dish:"chicken-red-tamales"},{n:"Puerco",dish:"pork-red-tamales"},{n:"Nopal con queso",dish:"nopales-cheese-tamales",veg:true}]}},
 
     {id:"tortas",
-      prices:[{p:6,en:"each",es:"c/u"}],
-      en:{n:"Tortas",n2:"Mexican Sandwiches",d:"on a baguette portion · grilled pork with beans and pico de gallo · alambre with chicken, pork, chorizo, onion, bell pepper and bacon",
-        opts:[{n:"Puerco asado",n2:"Grilled pork",dish:"grilled-pork-torta"},{n:"Alambre",n2:"Alambre",dish:"alambre-tortas"}],
-        note:"Add your own: pico de gallo (tomato, onion, lime and salt), chopped onion with coriander, cream and/or habanero chilli."},
-      es:{n:"Tortas",d:"en porción de baguette · asado con frijoles y pico de gallo · alambre con pollo, puerco, chorizo, cebolla, chile morrón y tocino",
-        opts:[{n:"Puerco asado",dish:"grilled-pork-torta"},{n:"Alambre",dish:"alambre-tortas"}],
-        note:"Agrégale a tu gusto: pico de gallo (tomate, cebolla, limón y sal), cebolla picada con cilantro, crema y/o chile habanero."}},
+      prices:[{p:7,en:"each",es:"c/u"}],
+      en:{n:"Tortas",n2:"Mexican Sandwiches",d:"on a petit baguette · Mexican-style sandwich",
+        opts:[{n:"Cerdo asado",n2:"Roasted pork",dish:"grilled-pork-torta"},{n:"Alambre",n2:"Alambre",dish:"alambre-tortas"},{n:"Pollo al pastor",n2:"Al pastor chicken",img:"/img/dish/Pollo al pastor.jpeg"}]},
+      es:{n:"Tortas",d:"en petit baguette · sándwich estilo mexicano",
+        opts:[{n:"Cerdo asado",dish:"grilled-pork-torta"},{n:"Alambre",dish:"alambre-tortas"},{n:"Pollo al pastor",img:"/img/dish/Pollo al pastor.jpeg"}]}},
 
     {id:"tacos",
-      prices:[{q:3,p:7}],
-      en:{n:"Tacos",d:"on corn tortillas",
-        opts:[{n:"Puerco asado",n2:"Grilled pork",dish:"grilled-pork-tacos"},{n:"Alambre",n2:"Alambre",dish:"alambre-tacos"}],
-        note:"Add your own: pico de gallo (tomato, onion, lime and salt), chopped onion with coriander, cream and/or habanero chilli."},
-      es:{n:"Tacos",d:"en tortilla de maíz",
-        opts:[{n:"Puerco asado",dish:"grilled-pork-tacos"},{n:"Alambre",dish:"alambre-tacos"}],
-        note:"Agrégale a tu gusto: pico de gallo (tomate, cebolla, limón y sal), cebolla picada con cilantro, crema y/o chile habanero."}},
-
-    {id:"aguas-frescas",
-      prices:[{p:3},{p:2,en:"with any dish",es:"con cualquier platillo"}],
-      en:{n:"Aguas Frescas",n2:"Fresh Waters",d:"Our drink this week:",
-        opts:[{n:"Horchata",dish:"horchata"}]},
-      es:{n:"Aguas Frescas",d:"Bebida de la semana:",
-        opts:[{n:"Horchata",dish:"horchata"}]}}
+      prices:[{q:3,p:8}],
+      en:{n:"Tacos",d:"order of 3 tacos",
+        opts:[{n:"Cerdo asado",n2:"Roasted pork",dish:"grilled-pork-tacos"},{n:"Alambre",n2:"Alambre",dish:"alambre-tacos"},{n:"Pollo al pastor",n2:"Al pastor chicken",img:"/img/dish/Pollo al pastor.jpeg"}]},
+      es:{n:"Tacos",d:"orden de 3 tacos",
+        opts:[{n:"Cerdo asado",dish:"grilled-pork-tacos"},{n:"Alambre",dish:"alambre-tacos"},{n:"Pollo al pastor",img:"/img/dish/Pollo al pastor.jpeg"}]}}
   ],
   notes:[
-    {en:"No dish is spicy. Hot salsa served separately, on request.",
-     es:"Ningún platillo es picante. Salsa picante aparte, a solicitud."},
-    {en:"Delivery available — extra charge applies (ask us).",
-     es:"Servicio a domicilio disponible — cargo extra (consúltanos)."},
-    {en:"Grilled pork and alambre contain soy, sulphites and gluten (wheat). Alambre also contains milk and celery. Horchata contains milk.",
-     es:"El asado y el alambre llevan soya, sulfitos y gluten (trigo). El alambre lleva además leche y apio. La horchata lleva leche."},
-    {en:"Ask our team about allergens.",
-     es:"Consulta alérgenos con nuestro equipo."}
+    {en:"None of our dishes are spicy. Hot sauce on the side, upon request.", es:"Ningún platillo es picante. Salsa picante aparte, a solicitud."},
+    {en:"Customize to your taste: pico de gallo (tomato, onion, lime and salt), chopped onion with cilantro, sour cream and/or habanero chili.", es:"Agrégale a tu gusto: pico de gallo (tomate, cebolla, limón y sal), cebolla picada con cilantro, crema y/o chile habanero."},
+    {en:"Delivery available — extra charge (ask us).", es:"Servicio a domicilio disponible — cargo extra (consúltanos)."},
+    {en:"The roasted pork (asado) and alambre contain soy, sulphites and gluten (wheat). The alambre also contains milk and celery. The horchata contains milk.", es:"El asado y el alambre llevan soya, sulfitos y gluten (trigo). El alambre lleva además leche y apio. La horchata lleva leche."},
+    {en:"Please ask our team about allergens.", es:"Consulta alérgenos con nuestro equipo."}
   ]
 };
