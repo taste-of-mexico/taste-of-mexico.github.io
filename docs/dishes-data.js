@@ -427,7 +427,14 @@ const WEEKLY_MENU={
       en:{n:"Tacos",d:"order of 3 tacos",
         opts:[{n:"Cerdo asado",n2:"Roasted pork",dish:"grilled-pork-tacos"},{n:"Alambre",n2:"Alambre",dish:"alambre-tacos"},{n:"Pollo al pastor",n2:"Al pastor chicken",dish:"pollo-al-pastor"}]},
       es:{n:"Tacos",d:"orden de 3 tacos",
-        opts:[{n:"Cerdo asado",dish:"grilled-pork-tacos"},{n:"Alambre",dish:"alambre-tacos"},{n:"Pollo al pastor",dish:"pollo-al-pastor"}]}}
+        opts:[{n:"Cerdo asado",dish:"grilled-pork-tacos"},{n:"Alambre",dish:"alambre-tacos"},{n:"Pollo al pastor",dish:"pollo-al-pastor"}]}},
+
+    {id:"aguas-frescas",
+      prices:[{p:3},{p:2,en:"with any dish",es:"con cualquier platillo"}],
+      en:{n:"Aguas Frescas",n2:"Fresh Waters",d:"Our drink this week:",
+        opts:[{n:"Horchata",dish:"horchata"}]},
+      es:{n:"Aguas Frescas",d:"Bebida de la semana:",
+        opts:[{n:"Horchata",dish:"horchata"}]}}
   ],
   notes:[
     {en:"None of our dishes are spicy. Hot sauce on the side, upon request.", es:"Ningún platillo es picante. Salsa picante aparte, a solicitud."},
