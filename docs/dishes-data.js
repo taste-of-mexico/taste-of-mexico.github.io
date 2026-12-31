@@ -272,6 +272,16 @@ const DISHES=[
     howToEat:{en:"The torta arrives assembled and ready to go — grilled pork, black beans, lettuce, tomato, onion and mashed avocado all packed into the roll — so it's eaten by hand like a hearty Mexican sandwich. Every bite mixes the pork, beans, avocado and fresh vegetables together, and salsa or extra chile can be added on the side if you want more heat.",
         es:"La torta llega armada y lista para comer — cerdo asado, frijoles negros, lechuga, tomate, cebolla y aguacate machacado, todo dentro del baguette — así que se come con las manos como un sándwich mexicano abundante. Cada mordida mezcla el cerdo, el frijol, el aguacate y las verduras frescas, y se puede añadir salsa o más chile aparte al gusto si se desea más picante."}},
 
+  {id:"pollo-al-pastor",cat:"tacos",active:true,a:["gluten","soy","sulphites"],img:"/img/dish/Pollo al pastor.jpeg",imgW:2688,imgH:1512,video:"",
+    en:{n:"Pollo al Pastor",n2:"Al Pastor Chicken",d:"Pastor-marinated chicken cooked slowly until tender and juicy, served in tacos or tortas with onion, coriander and pineapple."},
+    es:{n:"Pollo al Pastor",d:"Pollo marinado al pastor, cocido lentamente hasta quedar tierno y jugoso, servido en tacos o tortas con cebolla, cilantro y piña."},
+    culture:{en:"Al pastor seasoning grew out of Lebanese-Mexican immigrant cooking in central Mexico, where spit-roasted, shawarma-style meat was adapted with local chiles and pineapple to become one of the country's most beloved taquería flavours. This chicken version keeps that same classic pastor spirit — everyday street food made for sharing in tacos or a crusty torta.",
+        es:"El sazón al pastor surgió de la cocina de inmigrantes libaneses en el centro de México, donde la carne asada al trompo estilo shawarma se adaptó con chiles locales y piña hasta convertirse en uno de los sabores de taquería más queridos del país. Esta versión con pollo conserva ese mismo espíritu clásico al pastor — comida callejera cotidiana pensada para disfrutarse en tacos o en una torta."},
+    craft:{en:"The chicken gets a long marinade in our pastor seasoning before it's cooked slowly until tender and juicy. Good al pastor can't be rushed — the marinade needs time to build real depth of flavour.",
+        es:"El pollo recibe un marinado prolongado en nuestro sazón al pastor antes de cocinarse lentamente hasta quedar tierno y jugoso. Un buen al pastor no se puede apresurar — el marinado necesita tiempo para desarrollar todo su sabor."},
+    howToEat:{en:"Enjoy it in corn tortilla tacos or inside a torta roll. Add salsa, lime, onion with coriander or pineapple to taste, and eat by hand.",
+        es:"Disfrútalo en tacos de tortilla de maíz o dentro de una torta. Añade salsa, limón, cebolla con cilantro o piña al gusto, y cómelo con la mano."}},
+
   // GORDITAS & EMPANADAS
   {id:"alambre-gorditas",cat:"gorditas",active:true,a:["gluten","milk","soy","sulphites"],img:"/img/dish/Alambre Gorditas.webp",imgW:800,imgH:498,video:"",
     en:{n:"Gorditas de Alambre",n2:"Alambre Gorditas",d:"Thick corn masa pockets filled with alambre: griddled meat with pepper, onion, bacon and melted cheese."},
@@ -408,16 +418,16 @@ const WEEKLY_MENU={
     {id:"tortas",
       prices:[{p:7,en:"each",es:"c/u"}],
       en:{n:"Tortas",n2:"Mexican Sandwiches",d:"on a petit baguette · Mexican-style sandwich",
-        opts:[{n:"Cerdo asado",n2:"Roasted pork",dish:"grilled-pork-torta"},{n:"Alambre",n2:"Alambre",dish:"alambre-tortas"},{n:"Pollo al pastor",n2:"Al pastor chicken",img:"/img/dish/Pollo al pastor.jpeg"}]},
+        opts:[{n:"Cerdo asado",n2:"Roasted pork",dish:"grilled-pork-torta"},{n:"Alambre",n2:"Alambre",dish:"alambre-tortas"},{n:"Pollo al pastor",n2:"Al pastor chicken",dish:"pollo-al-pastor"}]},
       es:{n:"Tortas",d:"en petit baguette · sándwich estilo mexicano",
-        opts:[{n:"Cerdo asado",dish:"grilled-pork-torta"},{n:"Alambre",dish:"alambre-tortas"},{n:"Pollo al pastor",img:"/img/dish/Pollo al pastor.jpeg"}]}},
+        opts:[{n:"Cerdo asado",dish:"grilled-pork-torta"},{n:"Alambre",dish:"alambre-tortas"},{n:"Pollo al pastor",dish:"pollo-al-pastor"}]}},
 
     {id:"tacos",
       prices:[{q:3,p:8}],
       en:{n:"Tacos",d:"order of 3 tacos",
-        opts:[{n:"Cerdo asado",n2:"Roasted pork",dish:"grilled-pork-tacos"},{n:"Alambre",n2:"Alambre",dish:"alambre-tacos"},{n:"Pollo al pastor",n2:"Al pastor chicken",img:"/img/dish/Pollo al pastor.jpeg"}]},
+        opts:[{n:"Cerdo asado",n2:"Roasted pork",dish:"grilled-pork-tacos"},{n:"Alambre",n2:"Alambre",dish:"alambre-tacos"},{n:"Pollo al pastor",n2:"Al pastor chicken",dish:"pollo-al-pastor"}]},
       es:{n:"Tacos",d:"orden de 3 tacos",
-        opts:[{n:"Cerdo asado",dish:"grilled-pork-tacos"},{n:"Alambre",dish:"alambre-tacos"},{n:"Pollo al pastor",img:"/img/dish/Pollo al pastor.jpeg"}]}}
+        opts:[{n:"Cerdo asado",dish:"grilled-pork-tacos"},{n:"Alambre",dish:"alambre-tacos"},{n:"Pollo al pastor",dish:"pollo-al-pastor"}]}}
   ],
   notes:[
     {en:"None of our dishes are spicy. Hot sauce on the side, upon request.", es:"Ningún platillo es picante. Salsa picante aparte, a solicitud."},
